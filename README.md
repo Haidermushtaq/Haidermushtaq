@@ -1,16 +1,86 @@
-## Hi there 👋
+<h1 align="center">Haider Mushtaq</h1>
+<p align="center">AI Developer | Agentic Systems, RAG and Multi-Agent Workflows</p>
 
-<!--
-**Haidermushtaq/Haidermushtaq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://linkedin.com/in/haider-mushtaq-9b047b2b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:haidermushtaq87@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an AI developer specializing in agentic systems, with a focus on multi-agent workflows, retrieval-augmented generation and the Model Context Protocol. I am currently studying for a BS in Artificial Intelligence at COMSATS University Islamabad, Wah Campus, with an expected graduation in 2027. I am the founder of ZYMAL AI, a multi-tenant, multi-agent SaaS platform in development that automates marketing, operations and finance for small businesses using 11 agents across 3 departments orchestrated with LangGraph, tenant-isolated RAG on Pinecone with metadata filtering, and a generative UI dashboard. Alongside my studies I work as a freelance Shopify developer and social media manager for clients, and I am based in Azad Kashmir, Pakistan.
+
+## Currently Building
+
+- ZYMAL AI, a multi-tenant multi-agent SaaS platform in development, which is also my final year project
+- Completing the IBM RAG and Agentic AI Professional Certificate
+- A 5-project agentic AI portfolio, each project with a live deployment and evaluation metrics: a RAG system with an eval harness, a multi-agent research assistant built with LangGraph and CrewAI, an autonomous agent with a harness loop, a human-in-the-loop enterprise agent, and a public MCP server
+
+## Selected Projects
+
+| Project | Description | Tech Stack |
+| --- | --- | --- |
+| [AXIOM](https://github.com/Haidermushtaq/axiom) | Self-governing 5-agent enterprise decision system built from Revenue, Risk, Execute, Governor and Sentinel agents. Sentinel scores each agent from 0 to 100 and rewrites the system prompt of any agent scoring below 60. Built with teammate Amman Khan for the lablab.ai AI Agent Olympics, Milan AI Week 2026. | Python, LangGraph, Gemini 2.5 Flash, Vultr, Nginx, systemd |
+| [Splivy](https://github.com/Haidermushtaq/splivy) | Expense-splitting mobile app supporting custom and equal splits, multiple payers with net settlement, guest one-time expenses, payment proof uploads, a friends system and real-time sync. Backed by a 9-table schema with full row level security. | Flutter, Supabase, Riverpod |
+| [Taskly](https://github.com/Haidermushtaq/taskly) | Team-based task manager with per-team roles, due dates, priorities, search and filter, realtime updates and chat. Built for my internship, with a tagged [v1.0.0 release](https://github.com/Haidermushtaq/taskly/releases/tag/v1.0.0). | Flutter, Supabase, RLS |
+| [RidePool](https://github.com/Haidermushtaq/ridepool) | Ride-sharing optimization using algorithm design techniques (DAA course project). | TypeScript, Python, Dart |
+| BizAgent | Multi-agent business assistant composed of an Orchestrator, a Business Analyst and an Action Advisor. Capstone project for the Google and Kaggle 5-Day AI Agents Intensive. | Google ADK, MCP, A2A |
+| [Computer Vision Research Labs](https://github.com/Haidermushtaq/Computer-Vision-) | Skin lesion classification on the ISIC and HAM10000 datasets, benchmarking 8 transfer learning CNNs and deep features paired with classical ML classifiers. Also measures the effect of image filtering on the top models, ResNet50, DenseNet121 and ResNet101. | PyTorch, scikit-learn, XGBoost |
+
+## Technical Skills
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+### Agentic AI and LLMs
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=claude&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-5A67D8?style=flat-square&logo=databricks&logoColor=white)
+
+### ML and DL
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square&logo=xgboost&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+
+### Apps and Infrastructure
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Vultr](https://img.shields.io/badge/Vultr-007BFC?style=flat-square&logo=vultr&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+
+## Certifications
+
+- AI Agents in LangGraph, DeepLearning.AI (completed)
+- 5-Day AI Agents Intensive, Google and Kaggle (completed)
+- Google SEO Fundamentals, UC Davis on Coursera (completed)
+- IBM RAG and Agentic AI Professional Certificate (in progress)
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Haidermushtaq&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haidermushtaq&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+</p>
+
+---
+
+Open to AI engineering roles and agentic automation projects.
