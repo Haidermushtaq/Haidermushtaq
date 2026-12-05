@@ -2,6 +2,7 @@
 <p align="center">AI Developer | Agentic Systems, RAG and Multi-Agent Workflows</p>
 
 <p align="center">
+  <a href="https://haidermushtaq.github.io"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/haider-mushtaq-9b047b2b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:haidermushtaq87@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
