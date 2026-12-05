@@ -8,11 +8,10 @@
 
 ## About
 
-I am an AI developer specializing in agentic systems, with a focus on multi-agent workflows, retrieval-augmented generation and the Model Context Protocol. I am currently studying for a BS in Artificial Intelligence at COMSATS University Islamabad, Wah Campus, with an expected graduation in 2027. I am the founder of ZYMAL AI, a multi-tenant, multi-agent SaaS platform in development that automates marketing, operations and finance for small businesses using 11 agents across 3 departments orchestrated with LangGraph, tenant-isolated RAG on Pinecone with metadata filtering, and a generative UI dashboard. Alongside my studies I work as a freelance Shopify developer and social media manager for clients, and I am based in Azad Kashmir, Pakistan.
+I am an AI developer specializing in agentic systems, with a focus on multi-agent workflows, retrieval-augmented generation and the Model Context Protocol. I am currently studying for a BS in Artificial Intelligence at COMSATS University Islamabad, Wah Campus, with an expected graduation in 2027. Alongside my studies I work as a freelance Shopify developer and social media manager for clients, and I am based in Azad Kashmir, Pakistan.
 
 ## Currently Building
 
-- ZYMAL AI, a multi-tenant multi-agent SaaS platform in development, which is also my final year project
 - Completing the IBM RAG and Agentic AI Professional Certificate
 - A 5-project agentic AI portfolio, each project with a live deployment and evaluation metrics: a RAG system with an eval harness, a multi-agent research assistant built with LangGraph and CrewAI, an autonomous agent with a harness loop, a human-in-the-loop enterprise agent, and a public MCP server
 
