@@ -14,7 +14,6 @@ I am an AI developer specializing in agentic systems, with a focus on multi-agen
 ## Currently Building
 
 - TraceRepair, my final year project with Haider Zahoor, supervised by Dr. Khalid Iqbal Khattak. It's a guard for multi-agent LangGraph systems (private repo for now).
-- A 5-project agentic AI portfolio, each project with a live deployment and evaluation metrics: a RAG system with an eval harness, a multi-agent research assistant built with LangGraph and CrewAI, an autonomous agent with a harness loop, a human-in-the-loop enterprise agent, and a public MCP server
 
 ## Selected Projects
 
