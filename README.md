@@ -14,7 +14,6 @@ I am an AI developer specializing in agentic systems, with a focus on multi-agen
 ## Currently Building
 
 - TraceRepair, my final year project with Haider Zahoor, supervised by Dr. Khalid Iqbal Khattak. It's a guard for multi-agent LangGraph systems (private repo for now).
-- Completing the IBM RAG and Agentic AI Professional Certificate
 - A 5-project agentic AI portfolio, each project with a live deployment and evaluation metrics: a RAG system with an eval harness, a multi-agent research assistant built with LangGraph and CrewAI, an autonomous agent with a harness loop, a human-in-the-loop enterprise agent, and a public MCP server
 
 ## Selected Projects
@@ -72,7 +71,7 @@ I am an AI developer specializing in agentic systems, with a focus on multi-agen
 - AI Agents in LangGraph, DeepLearning.AI (completed)
 - 5-Day AI Agents Intensive, Google and Kaggle (completed)
 - Google SEO Fundamentals, UC Davis on Coursera (completed)
-- IBM RAG and Agentic AI Professional Certificate (in progress)
+- IBM RAG and Agentic AI Professional Certificate (completed)
 
 ## GitHub Stats
 
