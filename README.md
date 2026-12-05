@@ -12,6 +12,7 @@ I am an AI developer specializing in agentic systems, with a focus on multi-agen
 
 ## Currently Building
 
+- TraceRepair, my final year project with Haider Zahoor, supervised by Dr. Khalid Iqbal Khattak. It's a guard for multi-agent LangGraph systems (private repo for now).
 - Completing the IBM RAG and Agentic AI Professional Certificate
 - A 5-project agentic AI portfolio, each project with a live deployment and evaluation metrics: a RAG system with an eval harness, a multi-agent research assistant built with LangGraph and CrewAI, an autonomous agent with a harness loop, a human-in-the-loop enterprise agent, and a public MCP server
 
@@ -19,6 +20,7 @@ I am an AI developer specializing in agentic systems, with a focus on multi-agen
 
 | Project | Description | Tech Stack |
 | --- | --- | --- |
+| TraceRepair (private repo, in progress) | My final year project, with Haider Zahoor, supervised by Dr. Khalid Iqbal Khattak. A guard for multi-agent LangGraph systems. It records every step, detects loops, tool retry loops and deadlocks, rolls the run back to the last checkpoint that made progress, applies a fix, and resumes. | Python, LangGraph, SQLite |
 | [AXIOM](https://github.com/Haidermushtaq/axiom) | Self-governing 5-agent enterprise decision system built from Revenue, Risk, Execute, Governor and Sentinel agents. Sentinel scores each agent from 0 to 100 and rewrites the system prompt of any agent scoring below 60. Built with teammate Amman Khan for the lablab.ai AI Agent Olympics, Milan AI Week 2026. | Python, LangGraph, Gemini 2.5 Flash, Vultr, Nginx, systemd |
 | [Splivy](https://github.com/Haidermushtaq/splivy) | Expense-splitting mobile app supporting custom and equal splits, multiple payers with net settlement, guest one-time expenses, payment proof uploads, a friends system and real-time sync. Backed by a 9-table schema with full row level security. | Flutter, Supabase, Riverpod |
 | [Taskly](https://github.com/Haidermushtaq/taskly) | Team-based task manager with per-team roles, due dates, priorities, search and filter, realtime updates and chat. Built for my internship, with a tagged [v1.0.0 release](https://github.com/Haidermushtaq/taskly/releases/tag/v1.0.0). | Flutter, Supabase, RLS |
