@@ -26,7 +26,6 @@ I am an AI developer specializing in agentic systems, with a focus on multi-agen
 | [Splivy](https://github.com/Haidermushtaq/splivy) | Expense-splitting mobile app supporting custom and equal splits, multiple payers with net settlement, guest one-time expenses, payment proof uploads, a friends system and real-time sync. Backed by a 9-table schema with full row level security. | Flutter, Supabase, Riverpod |
 | [Taskly](https://github.com/Haidermushtaq/taskly) | Team-based task manager with per-team roles, due dates, priorities, search and filter, realtime updates and chat. Built for my internship, with a tagged [v1.0.0 release](https://github.com/Haidermushtaq/taskly/releases/tag/v1.0.0). | Flutter, Supabase, RLS |
 | [RidePool](https://github.com/Haidermushtaq/ridepool) | Ride-sharing optimization using algorithm design techniques (DAA course project). | TypeScript, Python, Dart |
-| BizAgent | Multi-agent business assistant composed of an Orchestrator, a Business Analyst and an Action Advisor. Capstone project for the Google and Kaggle 5-Day AI Agents Intensive. | Google ADK, MCP, A2A |
 | [Computer Vision Research Labs](https://github.com/Haidermushtaq/Computer-Vision-) | Skin lesion classification on the ISIC and HAM10000 datasets, benchmarking 8 transfer learning CNNs and deep features paired with classical ML classifiers. Also measures the effect of image filtering on the top models, ResNet50, DenseNet121 and ResNet101. | PyTorch, scikit-learn, XGBoost |
 
 ## Technical Skills
